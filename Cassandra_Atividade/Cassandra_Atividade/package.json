@@ -1,0 +1,27 @@
+{
+  "name": "cassandra-espm-nosql",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felipemartau/cassandra-espm-nosql.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/felipemartau/cassandra-espm-nosql/issues"
+  },
+  "homepage": "https://github.com/felipemartau/cassandra-espm-nosql#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cassandra-driver": "^4.8.0",
+    "express": "^5.1.0"
+  }
+}
